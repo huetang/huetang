@@ -14,6 +14,8 @@ I'm a huge fan of using data to find patterns, cleaning messy datasets, and turn
 - Perform exploratory data analysis (EDA) to identify trends and insights
 - Present findings in a clear, simple way for non-technical audiences
 
+![Dashboard Preview](https://github.com/huetang/superstoreanalysis/blob/main/superstoredashboard.PNG)
+
 ---
 
 ## Projects
